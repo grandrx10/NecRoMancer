@@ -1,0 +1,2 @@
+-- Intentionally empty: replaces Roblox's default Animate script so no
+-- animations play. Client.RigidWalk drives the joints procedurally instead.
